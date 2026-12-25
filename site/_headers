@@ -1,0 +1,6 @@
+/sw-events/*
+  Cache-Control: no-store
+/count.txt
+  Cache-Control: no-store
+/*
+  Referrer-Policy: strict-origin-when-cross-origin

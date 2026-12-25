@@ -1,0 +1,6 @@
+[build]
+  command = "node prepare.mjs"
+  publish = "site"
+
+[context.deploy-preview]
+  command = "echo Preview keeps the existing public canonical URL"
